@@ -1,0 +1,40 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F3F7F7" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:text="Health AI" android:textColor="#063B43" android:textSize="30sp"
+            android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:text="Caafimaadkaaga iyo dhaqdhaqaaqaaga hal meel." android:textColor="#52666A"
+            android:textSize="14sp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"/>
+        <LinearLayout android:orientation="vertical" android:background="#063B43" android:padding="20dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="TALLAABOOYINKA MAANTA" android:textColor="#CDE8E8" android:textSize="12sp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/stepsValue" android:text="0" android:textColor="#FFFFFF"
+                android:textSize="42sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/stepsStatus" android:text="Sugaya oggolaanshaha sensor-ka…" android:textColor="#CDE8E8"
+                android:textSize="13sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <TextView android:text="Diiwaankaaga maanta" android:textColor="#063B43" android:textSize="20sp"
+            android:textStyle="bold" android:layout_marginTop="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/waterValue" android:text="Biyo: 0 koob" android:textSize="16sp" android:textColor="#20383B"
+            android:padding="14dp" android:background="#FFFFFF" android:layout_marginTop="10dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/addWater" android:text="+ Ku dar koob biyo" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/sleepValue" android:text="Hurdo: lama gelin" android:textSize="16sp" android:textColor="#20383B"
+            android:padding="14dp" android:background="#FFFFFF" android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/addSleep" android:text="Geli saacadaha hurdada" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/exerciseValue" android:text="Jimicsi: 0 daqiiqo" android:textSize="16sp" android:textColor="#20383B"
+            android:padding="14dp" android:background="#FFFFFF" android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/addExercise" android:text="Geli daqiiqadaha jimicsiga" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:text="AI Health Assistant" android:textColor="#063B43" android:textSize="20sp"
+            android:textStyle="bold" android:layout_marginTop="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:text="Noocan bilowga ah wuxuu bixiyaa talooyin guud oo offline ah. AI online ah weli lama xirin."
+            android:textColor="#52666A" android:textSize="14sp" android:layout_marginTop="6dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:text="Xogta waxaa lagu kaydiyaa telefoonkan. App-kan ma baaro cudur mana beddelo dhakhtar."
+            android:textColor="#687B7E" android:textSize="12sp" android:layout_marginTop="20dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>
